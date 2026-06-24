@@ -1,0 +1,494 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0a0a0a;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+    scroll-behavior: smooth;
+}
+
+body::selection {
+    background-color: rgb(13, 1, 67);
+}
+
+
+.background {
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    width: 100%;
+    margin-top: 200px;
+
+}
+
+.mainer h1 {
+    color: blue;
+    font-size: 50px;
+    text-align: center;
+    position: relative;
+    top: 100px;
+    letter-spacing: 10px;
+    left: 15px;
+    font-family: AlHadari;
+}
+
+.mainer h1 span {
+    background-image: linear-gradient(rgb(14, 14, 238), rgb(17, 17, 215));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.mainer {
+    position: absolute;
+    top: 0;
+
+}
+
+.mainer ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px;
+    font-size: 20px;
+    font-family: Ara ES Taqniya;
+    margin-right: 20px;
+transition: 1s;
+}
+
+
+.imlo img {
+    height: 100px;
+    width: 100px;
+    border: none;
+}
+
+.imlo img:hover {
+    border-bottom-width: 2px;
+    border-bottom-color: blue;
+
+
+}
+
+.display {
+    opacity: 1;
+}
+
+
+@media(max-width:550px) {
+    .mainer ul li {
+        opacity: 1;
+        transition: 1s;
+    }
+
+    .mainer ul {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .imlo img {
+        opacity: 1;
+    }
+ 
+    
+}
+
+
+.mainer li a {
+
+    color: rgb(9, 56, 106);
+    text-transform: none;
+    text-decoration: none;
+    transition: 1s;
+
+
+
+}
+
+.mainer li a:hover {
+
+    color: rgb(10, 121, 240);
+    text-transform: none;
+
+    padding: 10px;
+    border-left-color: rgb(0, 174, 255);
+    border-left-style: inset;
+    border-left-width: 3px;
+    border-bottom-width: 5px;
+    border-right-color: blue;
+    border-right-style: inset;
+transition: 1s;
+
+}
+
+.opacit{
+  display: none;
+    transition: 1s;
+}
+
+@media (max-width:768px) {
+
+
+    .mainer ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        justify-content: space-around;
+        gap: 20px;
+        font-size: 12px;
+    }
+
+    .background {
+        height: 300px;
+        width: 100%;
+    }
+
+   
+
+}
+
+.portfolio {
+    position: relative;
+    left: 20px;
+    display: block;
+    height: 100vh;
+
+}
+
+.logo {
+    display: block;
+    position: relative;
+    bottom: 90px;
+}
+
+.logo h1 span {
+    background-image: radial-gradient(rgb(18, 159, 247), rgb(11, 113, 186));
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+
+.logo h1 {
+    color: rgb(24, 108, 199);
+    text-align: center;
+    font-size: 50px;
+
+}
+
+
+
+.portfolio img {
+    position: relative;
+    height: 200px;
+    width: 200px;
+    border-radius: 20px;
+    float: left;
+    margin: 20px;
+    transition: 1s;
+}
+
+.portfolio img:hover {
+    transform: scale(1.1);
+}
+
+.backgroundform form {
+    height: 500px;
+    width: 100vw;
+    background-position: center;
+    background-size: cover;
+
+    position: relative;
+    top: 100px;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.login {
+    font-size: 70px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(19, 19, 96);
+    text-align: center;
+    animation: Log 2s infinite ease-out;
+}
+
+@keyframes Log {
+    from {
+        color: rgb(19, 19, 96);
+    }
+
+    to {
+        color: rgb(21, 21, 207);
+    }
+}
+
+
+
+
+.backgroundform label {
+    font-size: 50px;
+    background-image: radial-gradient(blue, rgb(3, 3, 148));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 500;
+    font-family: AlHadari;
+
+}
+
+
+@media(max-width:720px) {
+    .backgroundform {
+        margin-top: 100px;
+    }
+
+    .backgroundform label {
+
+        font-size: 30px;
+    }
+
+
+}
+
+.backgroundform input {
+    background-color: rgb(8, 8, 85);
+    width: 40%;
+    padding: 10px 5px;
+    border-radius: 15px;
+    color: white;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.backgroundform .sub {
+    margin-top: 70px;
+    background-color: rgb(8, 8, 85);
+    width: 20%;
+    padding: 20px 10px;
+    border-radius: 15px;
+    color: white;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-family: DG Modal3at;
+    cursor: pointer;
+    transition: 1s;
+}
+
+@media(max-width:720px) {
+
+
+    .backgroundform .sub {
+        font-size: 20px;
+    }
+
+
+}
+
+.backgroundform .sub:hover {
+    background-color: rgb(11, 11, 192);
+}
+
+.backgroundform img {
+    height: 170px;
+    width: 170px;
+
+}
+
+.backgroundform .logo {
+    position: relative;
+    top: 50px;
+    right: 60px;
+    background-blend-mode: darken;
+    background-color: #0a0a0a;
+
+
+}
+
+.backgroundform .qr {
+    position: relative;
+    bottom: 80px;
+    left: 100px;
+}
+
+@media (max-width:700px) {
+    .backgroundform {
+
+        height: 300px;
+
+    }
+}
+
+@media (min-width:1030px) {
+    .backgroundform {
+        height: 600px;
+    }
+}
+
+
+.vid h1 {
+    margin-top: 180px;
+    font-size: 60px;
+    font-family: Ara ES Taqniya;
+    color: rgb(0, 0, 111);
+    position: relative;
+    top: 120px
+}
+
+
+
+.vid video {
+    margin-top: 50px;
+    height: 400px;
+    width: 100vw;
+    margin-left: 10px;
+}
+
+.vid button {
+    background-color: rgb(1, 1, 129);
+    color: #0000ff;
+    font-size: 25px;
+    margin-left: 55px;
+    padding: 20px 20px;
+    border-style: outset;
+    border-left-color: blue;
+    border-top-color: white;
+    text-shadow: -2px 1px 1px rgb(0, 0, 17);
+    border-TOP-width: 4px;
+    border-left-width: 4px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    transition: 1s;
+    text-shadow: 1px -2px 1px rgb(17, 10, 61);
+}
+
+.vid button:hover {
+    background-color: rgb(9, 9, 179);
+    text-shadow: -2px -1px 1px rgb(34, 68, 182);
+    color: white;
+}
+
+@media (max-width:475px) {
+    .mainer ul {
+        font-size: 8px;
+
+    }
+
+    .logo {
+        margin-left: 60px;
+    }
+
+    .portfolio img {
+        margin-left: 60px;
+    }
+
+    .backgroundform {
+        margin-left: 50px;
+    }
+
+    .backgroundform input,
+    label {
+        margin-left: 70px;
+    }
+
+    .backgroundform .sub {
+        padding: 20px 40px;
+        width: 50%;
+        font-size: 20px;
+        margin-left: 80px;
+    }
+
+    .login {
+        margin-left: 57px;
+    }
+
+    .portfolio img {
+        height: 100px;
+        width: 100px;
+
+    }
+
+    .vid h1 {
+        margin-left: 50px;
+    }
+
+    .vid video {
+        margin-left: 80px;
+    }
+
+    .vid h1 {
+        margin-top: 150px;
+        font-size: 40px;
+    }
+}
+
+.cont h1 {
+    font-size: 5rem;
+    color: rgb(36, 9, 117);
+    text-align: center;
+    font-family: DG Modal3at;
+    animation-name: contact;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+
+
+}
+
+@keyframes contact {
+    0% {
+        opacity: 0;
+    }
+
+    50% {}
+
+    75% {
+        transform: translatey(-100px);
+        opacity: 1;
+    }
+
+    100% {
+        color: #0000ff;
+    }
+}
+
+.contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact::after {
+    content: '';
+    background-color: #0b0bdf;
+    height: 50px;
+    width: 50px;
+    position: relative;
+    bottom: 135px;
+    right: 320px;
+    border-radius: 25px;
+    animation: blur 1.2s ease 1s infinite;
+
+}
+
+@keyframes blur {
+    from {}
+
+    to {
+        box-shadow: 1px 1px 16px 4px blue;
+    }
+}
+
+.contact a img {
+    margin-top: 150px;
+    text-decoration: none;
+    height: 100px;
+    width: 100px;
+    border-radius: 20px;
+    border: blue 3px solid;
+    position: relative;
+    bottom: 20px;
+    left: 20px;
+}
